@@ -54,7 +54,8 @@ RNase-Free DNase Set (Qiagen; cat: 79254) – DNase I for on-column digestion
 1. Harvest worms
    1. Wash 2x with sterile M9, end with 100 uL of worm pellet, then add 1 mL of TRIzol. 
    1. Worm pellet should be <10% of TRIzol volume added. 
-      1. TRIzol is a monophasic solution of phenol and guanidine isothiocyanate, designed to isolate separate fractions of RNA, DNA, and proteins from samples. Guanidine isothiocyanate is a chaotropic salt that protects RNA from RNases. 
+      1. TRIzol is a monophasic solution of phenol and guanidine isothiocyanate, designed to isolate separate fractions of RNA, DNA, and proteins from samples. Guanidine isothiocyanate is a chaotropic salt that protects RNA from RNases.
+      2. TRIzol breaks open the worms, release RNA, inactivates RNAses and separates RNA from most DNA/proteins/lipids/other cellular material.  
 1. Homogenize tissue by performing 3 freeze/thaw/vortex cycles. 
    1. If tubes are already frozen, place in 37C bead bath until thawed, then vortex, then place in liquid nitrogen until frozen (~30 sec).  
    1. If tubes are not frozen, place in liquid nitrogen until frozen (~30 sec), then place in 37C bead bath until thawed, then vortex. 
