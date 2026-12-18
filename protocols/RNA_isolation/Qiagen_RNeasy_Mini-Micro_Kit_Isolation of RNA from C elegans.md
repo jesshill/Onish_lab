@@ -56,10 +56,9 @@ RNase-Free DNase Set (Qiagen; cat: 79254) – DNase I for on-column digestion
    1. Worm pellet should be <10% of TRIzol volume added. 
       1. TRIzol is a monophasic solution of phenol and guanidine isothiocyanate, designed to isolate separate fractions of RNA, DNA, and proteins from samples. Guanidine isothiocyanate is a chaotropic salt that protects RNA from RNases.
       2. TRIzol breaks open the worms, release RNA, inactivates RNAses and separates RNA from most DNA/proteins/lipids/other cellular material.  
-1. Homogenize tissue by performing 3 freeze/thaw/vortex cycles. 
-   1. If tubes are already frozen, place in 37C bead bath until thawed, then vortex, then place in liquid nitrogen until frozen (~30 sec).  
-   1. If tubes are not frozen, place in liquid nitrogen until frozen (~30 sec), then place in 37C bead bath until thawed, then vortex. 
-   1. Repeat 2 more times. 
+1. Homogenize tissue by performing 3 freeze/thaw cycles. 
+   1. If tubes ARE already frozen, place in thermo-mixer set to 37C, with the RPM set to at least 450. Let mix and thaw for at least 5 min. Then repeat by placing in liquid N2 until frozen (~30 sec).  
+   1. If tubes are NOT frozen, place in liquid nitrogen until frozen (~30 sec), then place in thermo-mixer set to 37C, with the RPM set to at least 450. Then repeat by placing back in liquid nitrogen.   
 1. Add 0.2 volumes of Phenol:Chloroform to samples, then pipette mix. 
    1. For a total sample volume of 1100 uL, add 220 uL of Phenol:Chloroform (1:5 ratio). 
       1. Chloroform is added to help with phase separation, which is obtained by centrifuging the sample. 
@@ -73,6 +72,9 @@ RNase-Free DNase Set (Qiagen; cat: 79254) – DNase I for on-column digestion
 1. Transfer 700 uL of sample to spin column.
 1. Adhere RNA to column by spinning (>8,000g, 30 sec, RT). Then discard flow through.
    1. Repeat step for any additional sample remaining.
+
+IMPORTANT: all discarded waste, needs to be in a dedicated waste container for RNA isolation that is "bleach free"!!!!
+
 1. Add 350 uL of RW1 to wash. Then spin (>8,000g, 30 sec, RT) and discard flow through. 
 1. Perform on-column digestion by adding 80 uL of DNase I/RDD to sample column. Incubate for 15 min at RT. 
    1. To prepare, add 70 uL of RDD buffer to 1 aliquot of DNase I stock. DNase I stock is 10 uL aliquot of 2.7 U/uL.
