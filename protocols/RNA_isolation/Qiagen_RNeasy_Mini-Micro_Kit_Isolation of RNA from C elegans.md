@@ -95,9 +95,9 @@ IMPORTANT: all discarded waste, needs to be in a dedicated waste container for R
 
 ### QUBIT FLUOROMETER
 
-The Qubit protocol can be found under the Qubit machine. Qubit assay tubes, Qubit Reagent, and Qubit Buffer are stored at RT above the machine. Qubit Standards are kept in the door of Robs fridge. Allow Qubit standards to equilibrate at room temp for 30 minutes prior to use. 
+The Qubit protocol can be found under the Qubit machine. Qubit assay tubes, Qubit Reagent, and Qubit Buffer are stored at RT above the machine. Qubit Standards are kept in the door of mini fridge. Allow Qubit standards to equilibrate at room temp for 30 minutes prior to use. 
 
-The Qubit light path is horizontal, so only label the tops of Qubit Assay Tubes.
+The Qubit light path is horizontal, so only label the tops of Qubit Assay Tubes!!!
 
 1. Make Qubit working solution out of Qubit Reagent and Qubit Buffer (need to choose between RNA BR or HS). 
 
@@ -105,13 +105,15 @@ The Qubit light path is horizontal, so only label the tops of Qubit Assay Tubes.
 
    Qubit RNA HS (high sensitivity) Reagent
 
-   \# = number of samples + 2 standards
+IMPORTANT: its ideal to increase the calculations by 1 extra sample to account for pipetting loss
+
+   \# = number of samples + 2 standards  
 
    vol. Qubit Reagent = # \* 1 uL
 
    vol. Qubit Buffer = # \* 199 uL 
 
-2. Make standard solutions in Qubit Assay Tubes (need to choose between RNA BR or HS standards). 
+3. Make standard solutions in Qubit Assay Tubes (need to choose between RNA BR or HS standards). 
    1. Label tubes for standard 1 and standard 2. Combine 190 uL of Qubit working solution with 10 uL of standard 1. Repeat for standard 2. 
 
    Qubit RNA BR Standards (10 – 1,200 ng)
@@ -126,12 +128,13 @@ The Qubit light path is horizontal, so only label the tops of Qubit Assay Tubes.
 
    Standard 2 (cat #: Q32852 D)
 
-3. Prepare samples in Qubit Assay Tubes. 
-   1. Combine 198 uL of Qubit working solution with 2 uL of sample.
-4. Vortex all tubes (standards and samples) for about 3 sec. 
-5. Lightly microfuge to bring contents down to the bottom of assay tubes.   
-6. Incubate tubes for 2 min at RT. 
-7. Now read standards then samples on Qubit. 
+4. Prepare samples in Qubit Assay Tubes. 
+   1. Combine 199 uL of Qubit working solution with 1 uL of sample.
+   1. Though you can choose between 180 uL of Qubit working solution and 20 uL of sample, to 199 uL of Qubit working solution and 1 uL of sample. There is a range to work from. 
+5. Vortex all tubes (standards and samples) for about 3 sec. 
+6. Lightly microfuge to bring contents down to the bottom of assay tubes.   
+7. Incubate tubes for 2 min at RT. 
+8. Now read standards then samples on Qubit. 
 
 ---
 
@@ -143,7 +146,7 @@ For RNA samples, look for a 2:1 ratio of 28S to 18S in eukaryotic RNA to determi
 
 RNA integrity number (RIN) value is calculated from the overall trace, including degraded products, which is better than just assessing the rRNA peaks alone.    
 
-The Agilent High Sensitivity RNA ScreenTape Assay (tape and reagents) is stored at 4C in the door of Robs fridge. This assay is for a sample range between 500 – 10,000 pg/uL (max is 10 ng) and 100 – 6000 nt. 
+The Agilent High Sensitivity RNA ScreenTape Assay (tape and reagents) is stored at 4C in the door of mini fridge. This assay is for a sample range between 500 – 10,000 pg/uL (max is 10 ng) and 100 – 6000 nt. 
 
 HS RNA ScreenTape (Agilent; cat: 5067-5579)
 
@@ -170,8 +173,7 @@ HS RNA ScreenTape Sample Buffer (Agilent; cat: 5067-5580)
       1. Heat to 72C for 3 min
 11. Place samples and ladder on ice for 2 min. 
 12. Spin down samples and ladder for 1 min. 
-13. Walk to 4150 TapeStation in MQC (4<sup>th</sup> floor of MRB, room 406)
-      1. Need to bring tips, ScreenTape, and samples
+13. Walk to 4150 TapeStation, and make sure to bring tips, ScreenTape, and samples.
 14. Carefully remove assay tube caps without disturbing samples. 
 15. Place tube strip, tips, and ScreenTape into TapeStation.
       1. Flick ScreenTape prior to inserting into machine! 
